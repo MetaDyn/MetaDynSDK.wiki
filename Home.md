@@ -12,6 +12,7 @@ The **MetaDyn SDK (`com.metadyn.sdk`)** is the official Unity 6 package for buil
 | :--- | :--- |
 | **[Getting Started](Getting-Started)** | Unity 6 setup, UPM installation, and first WebGL deployment |
 | **[Package Architecture & Samples](Package-Architecture)** | `Runtime/`, `Editor/`, and importable `Samples~/` overview |
+| **[SDK Components](SDK Components)** | Currently available SDK Components |
 | **[Multiplayer & Audio](Multiplayer-and-Audio)** | UGS Multiplayer Sessions, NGO Distributed Authority, and WebRTC spatial voice |
 | **[Avatars & Persistent Media](Avatars-and-Media)** | Runtime GLB avatars and Persistent Picture Frames (`MetaDynEmptyFrame`) |
 | **[Hosting & Deployment](Hosting-and-Deployment)** | BYO hosting with Netlify PAT, private cloud (VPC), or on-prem Nginx |
