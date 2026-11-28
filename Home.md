@@ -1,5 +1,3 @@
-Welcome to the MetaDynSDK wiki!
-
 # Welcome to the MetaDyn SDK Wiki
 
 The **MetaDyn SDK (`com.metadyn.sdk`)** is the official Unity 6 package for building open, self-hostable, multiplayer 3D web spaces with zero platform lock-in. Author in Unity 6, deploy to standard desktop and mobile browsers via WebGL2 (with progressive WebXR), and host on your own infrastructure.
